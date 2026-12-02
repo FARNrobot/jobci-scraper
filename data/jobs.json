@@ -1,12 +1,32 @@
 {
-  "last_updated": "2026-12-01T15:02:21.622670+00:00",
-  "total": 212,
+  "last_updated": "2026-12-02T14:57:27.261317+00:00",
+  "total": 213,
   "sources": [
+    "CM Porto",
     "Indeed",
-    "BAD",
-    "CM Porto"
+    "BAD"
   ],
   "jobs": [
+    {
+      "id": "be193c22add2",
+      "title": "Documentation Drafting & Matching Analyst",
+      "org": "QUANTEAM - Portugal",
+      "area": "Gestão da Informação",
+      "contrato": "Efetivo",
+      "modalidade": "Híbrido",
+      "setor": "ONG",
+      "local": "Internacional",
+      "nivel": "Sénior",
+      "tags": [
+        "EAD"
+      ],
+      "newBadge": true,
+      "posted": "2026-12-02",
+      "deadline": "2027-01-01",
+      "url": "https://www.indeed.com/viewjob?jk=f8edb64e53219d45",
+      "desc": "Who are we?\n\nQuanteam, founding entity of RAINBOW PARTNERS, is a consulting firm specialized in Banking and Financial Services. With more than 1200 consultants across 10 countries, we combine business and IT expertise to support leading institutions in transformation projects.\n\nOur core areas:\n\n➡ Qu…",
+      "source": "Indeed"
+    },
     {
       "id": "4b716de4ddb0",
       "title": "Arquivista - Administrativo",
