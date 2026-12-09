@@ -1,12 +1,30 @@
 {
-  "last_updated": "2026-12-09T03:26:43.538736+00:00",
-  "total": 213,
+  "last_updated": "2026-12-09T20:14:36.092558+00:00",
+  "total": 214,
   "sources": [
-    "BAD",
     "CM Porto",
+    "BAD",
     "Indeed"
   ],
   "jobs": [
+    {
+      "id": "934ecc2fede1",
+      "title": "Analista de GRC (Governance, Risk & Compliance) | Júnior / Intermédio 193",
+      "org": "MILESTONE II TECHNOLOGY, S.A.",
+      "area": "Gestão da Informação",
+      "contrato": "Efetivo",
+      "modalidade": "Remoto",
+      "setor": "Cultural",
+      "local": "Internacional",
+      "nivel": "Júnior",
+      "tags": [],
+      "newBadge": true,
+      "posted": "2026-12-09",
+      "deadline": "2027-01-08",
+      "url": "https://www.indeed.com/viewjob?jk=31de85c84826d655",
+      "desc": "**Analista de GRC (Governance, Risk \\& Compliance) \\| Júnior / Intermédio**\n\nA Milestone está à procura de um(a) colega para a função de Analista de GRC (Governance, Risk \\& Compliance), para integrar um cliente na área das Telecomunicações. O que valorizamos:\n\n· Perfil júnior ou intermédio na área…",
+      "source": "Indeed"
+    },
     {
       "id": "be193c22add2",
       "title": "Documentation Drafting & Matching Analyst",
