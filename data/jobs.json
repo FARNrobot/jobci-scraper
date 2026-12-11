@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-10T09:15:24.300268+00:00",
+  "last_updated": "2026-12-11T05:32:14.907808+00:00",
   "total": 214,
   "sources": [
-    "Indeed",
     "BAD",
-    "CM Porto"
+    "CM Porto",
+    "Indeed"
   ],
   "jobs": [
     {
