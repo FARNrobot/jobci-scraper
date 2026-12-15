@@ -1,12 +1,32 @@
 {
-  "last_updated": "2026-12-14T13:09:56.801730+00:00",
-  "total": 214,
+  "last_updated": "2026-12-15T11:53:18.087567+00:00",
+  "total": 215,
   "sources": [
     "Indeed",
-    "BAD",
-    "CM Porto"
+    "CM Porto",
+    "BAD"
   ],
   "jobs": [
+    {
+      "id": "99e93eaea4b4",
+      "title": "Compliance Officer Analyst",
+      "org": "Santander",
+      "area": "Gestão da Informação",
+      "contrato": "Efetivo",
+      "modalidade": "Presencial",
+      "setor": "Privado",
+      "local": "Internacional",
+      "nivel": "Médio",
+      "tags": [
+        "MARC"
+      ],
+      "newBadge": true,
+      "posted": "2026-12-14",
+      "deadline": "2027-01-13",
+      "url": "https://www.indeed.com/viewjob?jk=be7b85c86523e8cd",
+      "desc": "Compliance Officer Analyst\nCountry: Portugal\n**COMEÇA AQUI**  \n\n  \n\nO Santander (www.santander.com) está a evoluir de uma marca global de grande impacto para uma organização orientada pela tecnologia, e as nossas pessoas estão no centro desta jornada.\n  \n\n  \n\nJuntos, estamos a liderar uma transforma…",
+      "source": "Indeed"
+    },
     {
       "id": "934ecc2fede1",
       "title": "Analista de GRC (Governance, Risk & Compliance) | Júnior / Intermédio 193",
