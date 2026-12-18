@@ -1,12 +1,33 @@
 {
-  "last_updated": "2026-12-18T09:16:40.059934+00:00",
-  "total": 216,
+  "last_updated": "2026-12-18T17:30:20.973068+00:00",
+  "total": 217,
   "sources": [
-    "BAD",
     "CM Porto",
-    "Indeed"
+    "Indeed",
+    "BAD"
   ],
   "jobs": [
+    {
+      "id": "c538fbb39cd2",
+      "title": "Técnico Superior de Segurança no Trabalho / Gestão industrial (m/f)",
+      "org": "Unifogo",
+      "area": "Arquivo",
+      "contrato": "Efetivo",
+      "modalidade": "Presencial",
+      "setor": "Privado",
+      "local": "Internacional",
+      "nivel": "Médio",
+      "tags": [
+        "EAD",
+        "Gestão Documental"
+      ],
+      "newBadge": true,
+      "posted": "2026-12-18",
+      "deadline": "2027-01-17",
+      "url": "https://www.indeed.com/viewjob?jk=9a511a6884ad46e3",
+      "desc": "Juntamente com o currículo, pede\\-se que responda ao seguinte formulário:\n\nhttps://forms.gle/kY3G6r1iW6NRQp4g8 (até 8 de janeiro)\n\n**\\_Funções:**\n\n* Elaboração de Planos de Segurança e Saúde (PSS);\n* Elaboração de Fichas de Avaliação e Prevenção de Riscos (FAR/FPR);\n* Apoio na gestão documental e cu…",
+      "source": "Indeed"
+    },
     {
       "id": "5b929eaf6bcf",
       "title": "Analista de Dados Júnior – Porto (m/f)",
