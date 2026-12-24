@@ -1,12 +1,52 @@
 {
-  "last_updated": "2026-12-24T09:57:16.835082+00:00",
-  "total": 218,
+  "last_updated": "2026-12-24T18:27:53.501812+00:00",
+  "total": 220,
   "sources": [
-    "BAD",
     "Indeed",
-    "CM Porto"
+    "CM Porto",
+    "BAD"
   ],
   "jobs": [
+    {
+      "id": "8dfec7c0a8fb",
+      "title": "Video Content Analyst with Italian",
+      "org": "Cognizant",
+      "area": "Gestão da Informação",
+      "contrato": "Efetivo",
+      "modalidade": "Presencial",
+      "setor": "ONG",
+      "local": "Internacional",
+      "nivel": "Médio",
+      "tags": [],
+      "newBadge": true,
+      "posted": "2026-12-24",
+      "deadline": "2027-01-23",
+      "url": "https://www.indeed.com/viewjob?jk=eeecd471d3046a1c",
+      "desc": "**Video Content Analyst with Italian**\n\n\n**Job location: Greater Lisbon, Portugal**\n\n\n**Working hours: 3 shifts, 7 days/week**\n\n\nDo you love social media? Are you a fan of vlogging or constantly looking for videos to help solve your challenges? If the answer is yes, then you must start your career w…",
+      "source": "Indeed"
+    },
+    {
+      "id": "b69718fc70e2",
+      "title": "Personal Data Protection Analyst (GDPR & Privacy Compliance)",
+      "org": "CONSORT Group",
+      "area": "Gestão da Informação",
+      "contrato": "Efetivo",
+      "modalidade": "Remoto",
+      "setor": "ONG",
+      "local": "Internacional",
+      "nivel": "Sénior",
+      "tags": [
+        "SharePoint",
+        "GDPR",
+        "EAD"
+      ],
+      "newBadge": true,
+      "posted": "2026-12-24",
+      "deadline": "2027-01-23",
+      "url": "https://www.indeed.com/viewjob?jk=dd6ccc6cf7fecdd5",
+      "desc": "Every moment counts. Especially those you live to the fullest. Welcome to Consort Group.\n\n\nFor over 30 years, Consort Group has been helping companies leverage their data and infrastructure. It is backed by two leaders, Consortis and Consortia, and places people and social responsibility at the hear…",
+      "source": "Indeed"
+    },
     {
       "id": "c538fbb39cd2",
       "title": "Técnico Superior de Segurança no Trabalho / Gestão industrial (m/f)",
