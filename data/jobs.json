@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-24T18:27:53.501812+00:00",
+  "last_updated": "2026-12-25T01:08:38.992129+00:00",
   "total": 220,
   "sources": [
+    "BAD",
     "Indeed",
-    "CM Porto",
-    "BAD"
+    "CM Porto"
   ],
   "jobs": [
     {
@@ -18,7 +18,7 @@
       "local": "Internacional",
       "nivel": "Médio",
       "tags": [],
-      "newBadge": true,
+      "newBadge": false,
       "posted": "2026-12-24",
       "deadline": "2027-01-23",
       "url": "https://www.indeed.com/viewjob?jk=eeecd471d3046a1c",
@@ -40,7 +40,7 @@
         "GDPR",
         "EAD"
       ],
-      "newBadge": true,
+      "newBadge": false,
       "posted": "2026-12-24",
       "deadline": "2027-01-23",
       "url": "https://www.indeed.com/viewjob?jk=dd6ccc6cf7fecdd5",
