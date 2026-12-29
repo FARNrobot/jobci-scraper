@@ -1,12 +1,52 @@
 {
-  "last_updated": "2026-12-29T06:28:13.336648+00:00",
-  "total": 220,
+  "last_updated": "2026-12-29T16:59:46.256004+00:00",
+  "total": 222,
   "sources": [
-    "BAD",
+    "Indeed",
     "CM Porto",
-    "Indeed"
+    "BAD"
   ],
   "jobs": [
+    {
+      "id": "24fcfc4bcb75",
+      "title": "Content Analyst with Danish",
+      "org": "Cognizant",
+      "area": "Gestão da Informação",
+      "contrato": "Efetivo",
+      "modalidade": "Presencial",
+      "setor": "Privado",
+      "local": "Internacional",
+      "nivel": "Sénior",
+      "tags": [
+        "EAD"
+      ],
+      "newBadge": true,
+      "posted": "2026-12-29",
+      "deadline": "2027-01-28",
+      "url": "https://www.indeed.com/viewjob?jk=4ac55603d19d57e2",
+      "desc": "**Project: Content Analyst in Danish**\n\n\n**Schedule**: 24/7 – 08:00 to 17:00; 14:00 to 23:00; 23:00 to 08:00\n\n\n**Days off:** Typically consecutive, but one week each month (on average) they can be separated to align schedules.\n\n\n**Location**: Lisbon  \n\n  \n\n**Introduction**\n\n  \n\nContent Moderators pl…",
+      "source": "Indeed"
+    },
+    {
+      "id": "91defb7b9daa",
+      "title": "Analista de Investimentos e Gestão de Carteiras (M/F)",
+      "org": "LUZA Group",
+      "area": "Dados",
+      "contrato": "Efetivo",
+      "modalidade": "Remoto",
+      "setor": "Academia",
+      "local": "Internacional",
+      "nivel": "Sénior",
+      "tags": [
+        "EAD"
+      ],
+      "newBadge": true,
+      "posted": "2026-12-29",
+      "deadline": "2027-01-28",
+      "url": "https://www.indeed.com/viewjob?jk=670a828ebf4efaeb",
+      "desc": "#### **Sobre o trabalho Analista de Investimentos e Gestão de Carteiras (M/F)**\n\n\nA nossa empresa cliente procura um **Analista de Investimentos e Gestão de Carteiras** para integrar a estrutura de **Gestão de Patrimónios de um Family Office**, com reporte direto à Administração.\n\n\n**Principais tare…",
+      "source": "Indeed"
+    },
     {
       "id": "8dfec7c0a8fb",
       "title": "Video Content Analyst with Italian",
