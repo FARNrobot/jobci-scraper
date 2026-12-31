@@ -1,12 +1,32 @@
 {
-  "last_updated": "2026-12-30T21:07:23.322599+00:00",
-  "total": 222,
+  "last_updated": "2026-12-31T05:35:53.399522+00:00",
+  "total": 223,
   "sources": [
     "Indeed",
     "CM Porto",
     "BAD"
   ],
   "jobs": [
+    {
+      "id": "02333ab5bd69",
+      "title": "Analista de Segurança da Informação Sênior",
+      "org": "LUZA Group",
+      "area": "Dados",
+      "contrato": "Freelance",
+      "modalidade": "Remoto",
+      "setor": "Privado",
+      "local": "Internacional",
+      "nivel": "Sénior",
+      "tags": [
+        "EAD"
+      ],
+      "newBadge": true,
+      "posted": "2026-12-30",
+      "deadline": "2027-01-29",
+      "url": "https://www.indeed.com/viewjob?jk=e4e91fd4c84c9d96",
+      "desc": "#### **Sobre o trabalho Analista de Segurança da Informação Sênior**\n\n\nVenha fazer parte de um ecossistema vivo onde o futuro dos negócios é criado e vivido todos os dias. Faça parte desta transformação!\n\n\nNa LUZA Group, a paixão, a perseverança e a vontade de superar limites definem o nosso caminho…",
+      "source": "Indeed"
+    },
     {
       "id": "24fcfc4bcb75",
       "title": "Content Analyst with Danish",
