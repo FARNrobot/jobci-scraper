@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-12-31T05:35:53.399522+00:00",
+  "last_updated": "2026-12-31T14:04:31.866964+00:00",
   "total": 223,
   "sources": [
-    "Indeed",
     "CM Porto",
+    "Indeed",
     "BAD"
   ],
   "jobs": [
@@ -20,7 +20,7 @@
       "tags": [
         "EAD"
       ],
-      "newBadge": true,
+      "newBadge": false,
       "posted": "2026-12-30",
       "deadline": "2027-01-29",
       "url": "https://www.indeed.com/viewjob?jk=e4e91fd4c84c9d96",
